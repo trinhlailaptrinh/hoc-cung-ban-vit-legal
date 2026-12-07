@@ -1,0 +1,50 @@
+{
+ "format": "banvit-catalog/1",
+ "decks": [
+  {
+   "id": "ta9u1.m01.lo01",
+   "title": "Bước 0: Xem mình đang hổng gì",
+   "course": "Tiếng Anh 9 Unit 1",
+   "course_id": "tieng-anh-9-unit-1-local-community",
+   "url": "https://trinhlailaptrinh.github.io/hoc-cung-ban-vit-legal/decks/ta9u1.m01.lo01.banvit.json",
+   "page": "https://trinhlailaptrinh.github.io/hoc-cung-ban-vit-legal/the/ta9u1.m01.lo01/",
+   "videos": {}
+  },
+  {
+   "id": "ta9u1.m01.lo02",
+   "title": "Hiểu chuyện chuyển đến nơi ở mới",
+   "course": "Tiếng Anh 9 Unit 1",
+   "course_id": "tieng-anh-9-unit-1-local-community",
+   "url": "https://trinhlailaptrinh.github.io/hoc-cung-ban-vit-legal/decks/ta9u1.m01.lo02.banvit.json",
+   "page": "https://trinhlailaptrinh.github.io/hoc-cung-ban-vit-legal/the/ta9u1.m01.lo02/",
+   "videos": {}
+  },
+  {
+   "id": "ta9u1.m01.lo03",
+   "title": "Tả khu mình đang sống",
+   "course": "Tiếng Anh 9 Unit 1",
+   "course_id": "tieng-anh-9-unit-1-local-community",
+   "url": "https://trinhlailaptrinh.github.io/hoc-cung-ban-vit-legal/decks/ta9u1.m01.lo03.banvit.json",
+   "page": "https://trinhlailaptrinh.github.io/hoc-cung-ban-vit-legal/the/ta9u1.m01.lo03/",
+   "videos": {}
+  },
+  {
+   "id": "ta9u1.m01.lo04",
+   "title": "Gọi đúng người và đúng nghề",
+   "course": "Tiếng Anh 9 Unit 1",
+   "course_id": "tieng-anh-9-unit-1-local-community",
+   "url": "https://trinhlailaptrinh.github.io/hoc-cung-ban-vit-legal/decks/ta9u1.m01.lo04.banvit.json",
+   "page": "https://trinhlailaptrinh.github.io/hoc-cung-ban-vit-legal/the/ta9u1.m01.lo04/",
+   "videos": {}
+  },
+  {
+   "id": "ta9u1.m01.lo05",
+   "title": "Nghe và đọc rõ ba âm dễ lẫn",
+   "course": "Tiếng Anh 9 Unit 1",
+   "course_id": "tieng-anh-9-unit-1-local-community",
+   "url": "https://trinhlailaptrinh.github.io/hoc-cung-ban-vit-legal/decks/ta9u1.m01.lo05.banvit.json",
+   "page": "https://trinhlailaptrinh.github.io/hoc-cung-ban-vit-legal/the/ta9u1.m01.lo05/",
+   "videos": {}
+  }
+ ]
+}

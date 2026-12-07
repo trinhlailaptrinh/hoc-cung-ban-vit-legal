@@ -6,6 +6,7 @@ title: Hỗ trợ — Bạn Vít
 
 Bạn Vít là app thẻ học trên iPhone đi cùng kênh YouTube **Học cùng Bạn Vít**: mỗi video bài học có một bộ thẻ từ vựng, ngữ pháp và bẫy hay sai để bạn ôn lại theo lịch lặp lại ngắt quãng. Không quảng cáo, không tài khoản, tiến độ chỉ nằm trên máy.
 
+- [Thẻ học miễn phí theo từng bài](the/)
 - [Chính sách quyền riêng tư](privacy/)
 
 ## Câu hỏi thường gặp
